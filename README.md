@@ -35,7 +35,7 @@ Built client-facing web interfaces in React and Tailwind CSS, with reusable comp
 ## Education
 
 - **Software Engineering Programme (peer-to-peer)**, 42 Abu Dhabi, Abu Dhabi, UAE — Nov 2021 – Dec 2023
-- **BSc Computer Science**, University of the People (online, in progress)
+- **BSc Computer Science**, University of the People
 
 ## Featured projects
 
