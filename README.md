@@ -1,5 +1,7 @@
 # Sandy Abasman – Software Developer  
 
+Freelance fullstack developer in Ljubljana, Slovenia: React, Next.js, TypeScript and n8n automations. Portfolio and hiring: [https://sandyabasman.com](https://sandyabasman.com). [Hire me](https://sandyabasman.com/hire).
+
 <p align="left">  
   <img src="https://komarev.com/ghpvc/?username=SandyAbasman&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />  
 </p>
@@ -50,6 +52,9 @@ Prisma
 <p align="left">
   <a href="https://www.linkedin.com/in/abasifrekesandy/" target="_blank">  
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />  
+  </a>  
+  <a href="https://x.com/Abasman__sandy" target="_blank">  
+    <img align="center" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" height="30" />  
   </a>  
   <a href="https://www.threads.com/@sandy_abasman" target="_blank">  
     <img align="center" src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" height="30" />  
