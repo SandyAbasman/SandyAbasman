@@ -12,30 +12,17 @@ This GitHub shows my work, my thinking, and my growth. Everything here is built,
 
 ## 🛠️ Core Skills & Expertise  
 
-**Frontend & UI**  
-React · Next.js · JavaScript · TypeScript · HTML · CSS · TailwindCSS · Material UI · Styled Components · shadcn ui  
+**Frontend**  
+React · Next.js · TypeScript · Angular · JavaScript · Tailwind CSS · Redux Toolkit (RTK Query) · TanStack Start · Ant Design · Vite · WCAG accessibility · Reusable component libraries  
 
-**UI UX & Design**  
-Figma · User Research · Wireframing · Prototyping · Design Systems · Usability Testing  
+**Backend & Data**  
+Node.js · Django · PHP · Laravel · Wagtail CMS · PostgreSQL · GraphQL · REST API integration · Supabase  
 
-**State & Architecture**  
-use state , redux,RTK
+**AI & Automation**  
+n8n · AI product UIs · LLM and API-driven features · OpenRouter · OpenAI API  
 
-**Testing & Tooling**  
-Jest · Git · GitHub · GitLab · Bitbucket · Postman  
-
-**Automation & Workflows**  
-n8n · API Integrations · Webhooks · No code and Low code automation  
-
-**Currently Diving into Backend Technologies**  
-Node.js  
-pocketbase  
-Express  
-MongoDB  
-PostgreSQL  
-Firebase  
-Supabase  
-Prisma  
+**Tools**  
+Git · Docker · Amazon Web Services · Figma · Electron · Cursor · Claude Code  
 
 [![Core Skills](https://skillicons.dev/icons?i=react,nextjs,js,ts,cypress,git,bitbucket,gitlab,html,css,tailwindcss,materialui,styledcomponents,firebase,supabase,postman,figma)](https://skillicons.dev)  
 ![ShadCN](https://img.shields.io/badge/shadcn-ui-%2320232A.svg?style=for-the-badge&logoColor=white)  
