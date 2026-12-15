@@ -1,82 +1,66 @@
-# Sandy Abasman
+# Sandy Abasman – Software Developer  
 
-**Frontend / Fullstack Developer**
+<p align="left">  
+  <img src="https://komarev.com/ghpvc/?username=SandyAbasman&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />  
+</p>
 
-Frontend-leaning fullstack developer with about 3 years of remote experience building production web apps and AI-powered product interfaces in React, Next.js and TypeScript, backed by 2+ years of peer-to-peer software engineering at 42 Abu Dhabi. I build accessible, reusable component systems with Tailwind CSS and Redux Toolkit / RTK Query, work across Angular, Django/Wagtail and Laravel, integrate REST and GraphQL APIs and LLM-driven features, and automate workflows with n8n. Based in Ljubljana, Slovenia.
+I am a software developer with a strong focus on frontend and product development.
 
-[Portfolio](https://sandyabasman.com) · [LinkedIn](https://www.linkedin.com/in/abasifrekesandy)
+I build real projects using JavaScript and React, from user interfaces and flows to reusable components and plugins. I care about clean UI, readable code, and shipping things that actually work.
 
-## Experience
+This GitHub shows my work, my thinking, and my growth. Everything here is built, not imagined.
 
-### Fullstack / Frontend Engineer — Slovenia Africa Institute (SAI)
+## 🛠️ Core Skills & Expertise  
 
-Aug 2026 – Present · Remote (Slovenia)
+**Frontend & UI**  
+React · Next.js · JavaScript · TypeScript · HTML · CSS · TailwindCSS · Material UI · Styled Components · shadcn ui  
 
-Building the institute's public website in Angular with server-side rendering, including an interactive MapLibre map of Africa, and developing the Django/Wagtail editing tools staff use to publish content.
+**UI UX & Design**  
+Figma · User Research · Wireframing · Prototyping · Design Systems · Usability Testing  
 
-### Software Engineer — InternumAI
+**State & Architecture**  
+use state , redux,RTK
 
-Nov 2025 – Jul 2026 · Ljubljana, Slovenia (Hybrid)
+**Testing & Tooling**  
+Jest · Git · GitHub · GitLab · Bitbucket · Postman  
 
-Built an AI-powered OCR platform in Next.js.
+**Automation & Workflows**  
+n8n · API Integrations · Webhooks · No code and Low code automation  
 
-### Frontend Developer — C-Loreto Enterprises Ltd
+**Currently Diving into Backend Technologies**  
+Node.js  
+pocketbase  
+Express  
+MongoDB  
+PostgreSQL  
+Firebase  
+Supabase  
+Prisma  
 
-Jan 2025 – Oct 2025 · Remote · [uwa.ng](https://www.uwa.ng)
+[![Core Skills](https://skillicons.dev/icons?i=react,nextjs,js,ts,cypress,git,bitbucket,gitlab,html,css,tailwindcss,materialui,styledcomponents,firebase,supabase,postman,figma)](https://skillicons.dev)  
+![ShadCN](https://img.shields.io/badge/shadcn-ui-%2320232A.svg?style=for-the-badge&logoColor=white)  
 
-Built the React web client for UWA (uwa.ng), a job and gig marketplace with employee, employer and admin portals, using Redux Toolkit / RTK Query, Ant Design and Tailwind CSS.
+---
 
-### Frontend Developer — Groupio Travel
+## 📬 Connect with Me  
 
-Nov 2023 – Dec 2024 · Remote
+- **Email** ✉️ [abasifrekesandy@gmail.com](mailto:abasifrekesandy@gmail.com)  
 
-Built client-facing web interfaces in React and Tailwind CSS, with reusable components, responsive layouts and REST API integrations.
+**Socials**  
+<p align="left">
+  <a href="https://www.linkedin.com/in/abasifrekesandy/" target="_blank">  
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />  
+  </a>  
+  <a href="https://www.threads.com/@sandy_abasman" target="_blank">  
+    <img align="center" src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" height="30" />  
+  </a>  
+</p>  
 
-## Education
+---
 
-- **Software Engineering Programme (peer-to-peer)**, 42 Abu Dhabi, Abu Dhabi, UAE — Nov 2021 – Dec 2023
-- **BSc Computer Science**, University of the People
+## 📈 GitHub Stats  
 
-## Featured projects
-
-### [Axon UI Library](https://github.com/Joseph-Brendan/Axon-UI)
-
-Reusable React component library and Figma design system that I co-lead, with accessible primitives, theming and design tokens aligned with Figma.
-
-[GitHub](https://github.com/Joseph-Brendan/Axon-UI) · [Figma](https://www.figma.com/community/file/1462149115513609993/axon-ui-library)
-
-### Business Card to CRM OCR
-
-Bulk business-card upload tool that extracts contact details with OCR through n8n workflows, lets the user review and validate each contact, and exports validated contacts to Google Sheets.
-
-Next.js · TypeScript · Tailwind CSS · n8n · Google Drive / Google Sheets
-
-### [Luxury Hair by Dynamic](https://www.luxuryhairbydynamic.com)
-
-Storefront for premium wigs and extensions with product pages, filters, a persistent cart and Stripe Checkout, plus an admin panel for products and orders.
-
-Next.js · React · TypeScript · Tailwind CSS · Stripe · Cloudflare D1 and R2
-
-### [Evelyn Beauty Empire](https://www.evelynbeaauty.com)
-
-Luxury hair and styling storefront with a product catalog, cart and Stripe Checkout, appointment booking and a protected admin dashboard.
-
-React · TypeScript · Vite · Tailwind CSS · Supabase · Stripe
-
-## Skills
-
-**Frontend**
-
-React · Next.js · TypeScript · Angular · JavaScript · Tailwind CSS · Redux Toolkit (RTK Query) · TanStack Start · Ant Design · Vite · WCAG accessibility · reusable component libraries
-
-**Backend & data**
-
-Node.js · Django · PHP · Laravel · Wagtail CMS · PostgreSQL · GraphQL · REST API integration · Supabase
-
-**AI & automation**
-
-n8n · AI product UIs · LLM and API-driven features · OpenRouter · OpenAI API
-
-**Tools**
-
-Git · Docker · Amazon Web Services · Figma · Electron · Cursor · Claude Code
+<div>  
+  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=SandyAbasman&show_icons=true&theme=tokyonight" width="49%" />  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SandyAbasman&layout=compact&hide=html,css&theme=tokyonight" width="49%" />  
+</div>
