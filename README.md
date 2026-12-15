@@ -24,8 +24,7 @@ n8n · AI product UIs · LLM and API-driven features · OpenRouter · OpenAI API
 **Tools**  
 Git · Docker · Amazon Web Services · Figma · Electron · Cursor · Claude Code  
 
-[![Core Skills](https://skillicons.dev/icons?i=react,nextjs,js,ts,cypress,git,bitbucket,gitlab,html,css,tailwindcss,materialui,styledcomponents,firebase,supabase,postman,figma)](https://skillicons.dev)  
-![ShadCN](https://img.shields.io/badge/shadcn-ui-%2320232A.svg?style=for-the-badge&logoColor=white)  
+[![Core Skills](https://skillicons.dev/icons?i=react,nextjs,typescript,angular,javascript,tailwindcss,redux,vite,nodejs,django,php,laravel,postgresql,graphql,supabase,git,docker,aws,figma,electron)](https://skillicons.dev)  
 
 ---
 
